@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unheard: email verified</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#050407">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="stylesheet" href="../site.css">
+<style>
+  /* Only one of the four messages shows, picked by verified.js from the link Supabase sent. */
+  .state { display: none; }
+  html[data-state="verified"] .state-verified,
+  html[data-state="expired"] .state-expired,
+  html[data-state="failed"] .state-failed,
+  html[data-state="unknown"] .state-unknown,
+  html:not([data-state]) .state-unknown { display: block; }
+  .verified .tick {
+    width: 3.4rem; height: 3.4rem; margin: 0 auto 1.4rem; border-radius: 50%;
+    display: grid; place-items: center; background: var(--purple); color: #fff;
+    box-shadow: 0 0 0 0.5rem rgba(123, 44, 191, 0.22);
+  }
+  .verified .tick svg { width: 1.6rem; height: 1.6rem; }
+  .verified ol { text-align: left; max-width: 26rem; margin: 0 auto 1rem; padding-left: 1.3rem; }
+  .verified li { margin: 0.35rem 0; }
+  .verified h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; max-width: none; margin: 0 auto 1rem; }
+</style>
+<script src="verified.js"></script>
+</head>
+<body>
+<canvas id="liquid" aria-hidden="true"></canvas>
+<div class="fallback" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="wordmark" href="../" aria-label="Unheard home page">unheard<span class="dot"></span></a>
+</header>
+
+<main id="top">
+  <section class="beta verified" data-scene="beta">
+    <div class="wrap">
+      <div class="copy panel center" aria-live="polite">
+
+        <div class="state state-verified">
+          <div class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h1 class="reveal">Email verified</h1>
+          <p class="reveal">Your Unheard account is confirmed. You can close this page.</p>
+          <ol class="reveal">
+            <li>Go back to the Unheard app on your iPhone.</li>
+            <li>Sign in with the email and password you just chose.</li>
+          </ol>
+        </div>
+
+        <div class="state state-expired">
+          <h1 class="reveal">This link has expired</h1>
+          <p class="reveal">Confirmation links work once and only for a while. Some email apps open links to check them, which can use the link up before you tap it, so try signing in to Unheard first: your email may already be confirmed.</p>
+          <p class="reveal">If the app still asks you to confirm, tap Create an account again with the same email and we'll send a new link.</p>
+        </div>
+
+        <div class="state state-failed">
+          <h1 class="reveal">We couldn't confirm your email</h1>
+          <p class="reveal">Something went wrong with this link. Try signing in to Unheard first. If the app still asks you to confirm, tap Create an account again with the same email to get a new link.</p>
+        </div>
+
+        <div class="state state-unknown">
+          <h1 class="reveal">Confirm your email</h1>
+          <p class="reveal">This page opens when you tap the link in your Unheard confirmation email. Once your email is confirmed, sign in to the app with your email and password.</p>
+        </div>
+
+        <p class="small reveal">Need help? <a href="mailto:unheard.help@outlook.com">unheard.help@outlook.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="../liquid-data.js"></script>
+<script src="../liquid.js"></script>
+<script src="../site.js"></script>
+</body>
+</html>
