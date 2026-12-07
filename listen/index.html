@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A song shared on Unheard</title>
+<meta name="description" content="Someone shared a song with you on Unheard. Listen first: you find out who made it after.">
+<meta property="og:title" content="A song shared on Unheard">
+<meta property="og:description" content="Listen first. You find out who made it after.">
+<meta property="og:image" content="https://zachcorbs.github.io/icon.png">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#050407">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="stylesheet" href="../site.css">
+<style>
+  /* listen.js picks the message: a song link, or the page opened without one. */
+  .state { display: none; }
+  html[data-state="song"] .state-song,
+  html[data-state="unknown"] .state-unknown,
+  html:not([data-state]) .state-unknown { display: block; }
+  .listen h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; max-width: none; margin: 0 auto 1rem; }
+  .listen ol { text-align: left; max-width: 26rem; margin: 0 auto 1rem; padding-left: 1.3rem; }
+  .listen li { margin: 0.35rem 0; }
+</style>
+<script src="listen.js"></script>
+</head>
+<body>
+<canvas id="liquid" aria-hidden="true"></canvas>
+<div class="fallback" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="wordmark" href="../" aria-label="Unheard home page">unheard<span class="dot"></span></a>
+</header>
+
+<main id="top">
+  <section class="beta listen" data-scene="beta">
+    <div class="wrap">
+      <div class="copy panel center">
+
+        <div class="state state-song">
+          <h1 class="reveal">Someone shared a song with you</h1>
+          <p class="reveal">On Unheard you listen first and find out who made it after. The song opens in Discover as an anonymous preview.</p>
+          <p class="reveal"><a class="btn" id="open-app" href="../">Open in Unheard</a></p>
+          <p class="small reveal">Unheard is in a private beta on iPhone, for people 18 and over, by invitation. If the button does nothing, you don't have the app yet.</p>
+        </div>
+
+        <div class="state state-unknown">
+          <h1 class="reveal">Shared songs open here</h1>
+          <p class="reveal">When someone shares a song from Unheard, the link opens this page and then the app. This link doesn't include a song.</p>
+        </div>
+
+        <p class="reveal"><a class="btn btn-ghost" href="mailto:unheard.help@outlook.com?subject=Unheard%20beta%20invite%20request&amp;body=Hi%20Unheard%20team%2C%0A%0AI%27d%20like%20to%20join%20the%20Unheard%20private%20beta%20on%20iPhone.%0A%0AName%3A%0AI%27m%20joining%20as%20a%3A%20listener%20/%20artist%20/%20both%0AMy%20iPhone%20model%3A%0AGenres%20I%20love%20%28or%20make%29%3A%0AHow%20I%20heard%20about%20Unheard%3A%0A%0AI%20confirm%20I%27m%2018%20or%20over.%0A%0AThanks%21">Ask for an invite</a></p>
+        <p class="small reveal"><a href="../">What is Unheard?</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../guidelines/">Guidelines</a> · <a href="mailto:unheard.help@outlook.com">unheard.help@outlook.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="../liquid-data.js"></script>
+<script src="../liquid.js"></script>
+<script src="../site.js"></script>
+</body>
+</html>
