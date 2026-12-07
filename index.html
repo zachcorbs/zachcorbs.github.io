@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unheard: hear the music before you meet the artist</title>
+<meta name="description" content="Unheard is an iPhone app for discovering emerging artists without names or numbers in the way. Discover anonymous music, help shape unfinished songs in DemoSpace, and find your confidence in Backstage. Private beta.">
+<meta name="theme-color" content="#050407">
+<meta property="og:title" content="Unheard">
+<meta property="og:description" content="Hear the music before you meet the artist. A new home for emerging artists, in private beta on iPhone.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<canvas id="liquid" aria-hidden="true"></canvas>
+<div class="fallback" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="wordmark" href="#top" aria-label="Unheard, back to the top">unheard<span class="dot"></span></a>
+  <nav aria-label="Sections">
+    <a href="#discover">Discover</a>
+    <a href="#demospace">DemoSpace</a>
+    <a href="#backstage">Backstage</a>
+    <a href="#artists">For artists</a>
+  </nav>
+  <a class="btn btn-small" href="#beta">Join the beta</a>
+</header>
+
+<main id="top">
+  <section class="hero" data-scene="hero">
+    <div class="wrap">
+      <div class="copy">
+        <p class="eyebrow reveal"><span class="pulse"></span>Private beta on iPhone</p>
+        <h1 class="reveal">Hear the music before you meet the artist.</h1>
+        <p class="lead reveal">Unheard is a new home for emerging artists. Songs arrive without names, follower counts or numbers in the way, so every one gets a fair first listen.</p>
+        <div class="actions reveal">
+          <a class="btn" href="#beta">Ask for an invite</a>
+          <a class="btn btn-ghost" href="#discover">See how it works</a>
+        </div>
+      </div>
+    </div>
+    <p class="hint" data-no-liquid><span class="hint-wide">Press and pull the liquid</span><span class="hint-narrow">Scroll to explore</span></p>
+  </section>
+
+  <section class="manifesto" data-scene="manifesto" aria-label="What we believe">
+    <div class="wrap">
+      <ul class="beliefs">
+        <li class="reveal">Music before <em>identity.</em></li>
+        <li class="reveal">Opportunity before <em>popularity.</em></li>
+        <li class="reveal">Creativity before <em>perfection.</em></li>
+        <li class="reveal">No pay to be <em>heard.</em></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pillar" id="discover" data-scene="discover">
+    <div class="wrap">
+      <div class="copy panel">
+        <p class="num reveal">01 &middot; Discover</p>
+        <h2 class="reveal">Find tomorrow's favourite artist today.</h2>
+        <p class="reveal">Tell Unheard the genres and moods you love, then swipe through anonymous 30-second previews picked for you. Each song appears as its own liquid sculpture that moves with the music.</p>
+        <ul class="points reveal">
+          <li><strong>No names, no numbers.</strong> You judge the song, not the follower count.</li>
+          <li><strong>Reveal when it stays with you.</strong> One tap dives into the liquid and shows who made it.</li>
+          <li><strong>Fair for every artist.</strong> Nobody can pay to be ranked higher.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillar flip" id="demospace" data-scene="demospace">
+    <div class="wrap">
+      <div class="copy panel">
+        <p class="num reveal">02 &middot; DemoSpace</p>
+        <h2 class="reveal">Unfinished doesn't mean unheard.</h2>
+        <p class="reveal">Listen to songs that are still being made, and send the artist your idea in words: a lyric, a change of pace, the moment that gave you chills. Always free.</p>
+        <ul class="points reveal">
+          <li><strong>Honest and kind.</strong> Specific, respectful feedback is welcome, even when it isn't all praise.</li>
+          <li><strong>Checked first.</strong> Every idea is reviewed by a moderator before the artist sees it.</li>
+          <li><strong>You were there before it was finished.</strong> When an artist takes up your idea, they can choose to show you who they are.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillar" id="backstage" data-scene="backstage">
+    <div class="wrap">
+      <div class="copy panel">
+        <p class="num reveal">03 &middot; Backstage</p>
+        <h2 class="reveal">A private room for artists.</h2>
+        <p class="reveal">Backstage is only for artists. Share a rough idea, ask for help with a mix, and swap feedback with people who know how it feels to put music out there. Listeners never see it.</p>
+        <ul class="points reveal">
+          <li><strong>Nothing leaks out.</strong> What you post Backstage never appears in Discover or DemoSpace.</li>
+          <li><strong>Moderated.</strong> Feedback is checked before it reaches you, so it stays constructive.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillar flip" id="services" data-scene="services">
+    <div class="wrap">
+      <div class="copy panel">
+        <p class="num reveal">04 &middot; Artist Services <span class="tag">Later</span></p>
+        <h2 class="reveal">Room to grow a career.</h2>
+        <p class="reveal">After the beta, we'd like to add tools for learning, opportunities and, in time, ways to earn from your music. Our promise doesn't change: no one will ever have to pay to be heard.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="artists" id="artists" data-scene="artists">
+    <div class="wrap">
+      <p class="num reveal">For artists</p>
+      <h2 class="reveal">Everyone starts somewhere.</h2>
+      <p class="lead reveal">Unheard is built for the fear of putting your music out there for the first time. You decide what's heard, where, and when.</p>
+      <div class="cards">
+        <article class="card reveal">
+          <h3>Private until you say so</h3>
+          <p>Your recordings live in your own Vault. Nothing is published automatically, ever.</p>
+        </article>
+        <article class="card reveal">
+          <h3>You choose where it goes</h3>
+          <p>Send a finished song to Discover, a demo to DemoSpace, or a rough idea Backstage, one track at a time.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Anonymous by default</h3>
+          <p>Listeners hear your music first. Your name only appears when someone chooses to reveal you.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Learn what lands</h3>
+          <p>See how listeners respond to your songs, privately, without public like counts or leaderboards.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="liquid-section" id="liquid-audio" data-scene="liquid">
+    <div class="wrap">
+      <div class="copy">
+        <p class="num reveal">Liquid Audio</p>
+        <h2 class="reveal">Sound in motion.</h2>
+        <p class="reveal">Every song on Unheard becomes a sculpture of molten colour, glass or liquid metal. Its shape and colours come from a random seed, never from who made it, so the artwork can't give the artist away. In the app, it moves with the song.</p>
+        <p class="reveal small">Here on the website there's no music playing, so the liquid only breathes.</p>
+        <div class="actions reveal">
+          <button class="btn btn-ghost" type="button" id="shuffle">Show another sculpture</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="safety" id="safety" data-scene="safety">
+    <div class="wrap">
+      <p class="num reveal">Safety and privacy</p>
+      <h2 class="reveal">Built to be kind, not quiet.</h2>
+      <div class="cards three">
+        <article class="card reveal">
+          <h3>18 and over</h3>
+          <p>Unheard is for adults. Everyone confirms their age before they start.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Real moderators</h3>
+          <p>Ideas, feedback and track pictures are checked by people. Reports are reviewed within 48 hours.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Your data, your call</h3>
+          <p>Report, hide or block anyone, and delete your account from the app at any time. Read our <a href="privacy/">privacy notice</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="beta" id="beta" data-scene="beta">
+    <div class="wrap">
+      <div class="copy panel center">
+        <p class="eyebrow reveal"><span class="pulse"></span>Private beta</p>
+        <h2 class="reveal">Be one of the first to hear it.</h2>
+        <p class="reveal">Unheard is being tested on iPhone with a small group of listeners and artists, by invitation. Email us to ask for an invite code, and tell us whether you listen, make music, or both.</p>
+        <div class="actions reveal">
+          <a class="btn" href="mailto:unheard.help@outlook.com?subject=Unheard%20beta%20invite">Email for an invite</a>
+        </div>
+        <p class="small reveal">unheard.help@outlook.com &middot; For people aged 18 and over</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="wordmark" href="#top">unheard<span class="dot"></span></a>
+    <nav aria-label="Footer">
+      <a href="privacy/">Privacy notice</a>
+      <a href="mailto:unheard.help@outlook.com">Contact</a>
+    </nav>
+    <p>Music before identity. &copy; 2026 Unheard. In private beta.</p>
+  </div>
+</footer>
+
+<script src="liquid-data.js"></script>
+<script src="liquid.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
