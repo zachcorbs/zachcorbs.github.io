@@ -16,7 +16,7 @@
   }
   main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
   header { border-bottom: 1px solid #3c096c; padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
-  .brand { color: #c8a6f0; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: .85rem; margin: 0; }
+  .brand { color: #c8a6f0; text-decoration: none; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: .85rem; margin: 0; }
   h1 { font-size: 2rem; line-height: 1.2; margin: .3rem 0 .5rem; }
   h2 { font-size: 1.3rem; margin: 2.4rem 0 .6rem; color: #ffffff; }
   h2::before { content: ""; display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; background: #e5383b; margin-right: .6rem; vertical-align: middle; }
@@ -42,7 +42,7 @@
 <body>
 <main>
 <header>
-  <p class="brand">Unheard</p>
+  <a class="brand" href="../">Unheard</a>
   <h1>Privacy notice</h1>
   <p class="meta">Last updated 7 December 2026. This version covers the private test version (beta) of the Unheard iPhone app.</p>
 </header>
@@ -246,7 +246,10 @@ an important change, for example collecting a new kind of information.</p>
 <p>Email <a href="mailto:unheard.help@outlook.com">unheard.help@outlook.com</a> or use Contact us in the app (Profile &gt; Help).
 This is also the address for help with the app.</p>
 
-<footer>Unheard privacy notice, version 1 (beta), 7 December 2026.</footer>
+<footer>
+<nav aria-label="Unheard pages" style="display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-bottom:.5rem"><a href="../">Home</a><a href="../terms/">Terms of service</a><a href="../guidelines/">Community guidelines</a><a href="mailto:unheard.help@outlook.com">Contact</a></nav>
+Unheard privacy notice, version 1 (beta), 7 December 2026.
+</footer>
 </main>
 </body>
 </html>
